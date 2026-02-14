@@ -1,0 +1,11 @@
+# from base 16 to base 10
+hex_num=input("enter a base 16 number: ")
+b10_val=0
+hex_chr="0123456789ABCDEF"
+
+for chr in hex_num:
+    value=hex_chr.find(chr)
+    b10_val=(b10_val *16) + value
+
+print(f"Hexadecimal : {hex_num}")
+print(f"Decimal : {b10_val}")
